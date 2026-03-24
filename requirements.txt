@@ -1,0 +1,33 @@
+# Use the CPU-only index for smaller, faster builds
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Core Web & DB
+flask
+gunicorn
+flask-cors
+psycopg2-binary
+sqlalchemy
+flask_sqlalchemy
+# AI & Data (CPU Optimized)
+torch==2.5.1+cpu
+sentence-transformers
+mistralai==1.2.0
+numpy
+pandas
+joblib
+xgboost
+
+# Document Processing
+python-docx
+fpdf
+pytesseract
+pdf2image
+Pillow
+
+# FAISS RAG (Legal Assistant)
+faiss-cpu
+langchain-community
+langchain-mistralai
+langchain-text-splitters
+pypdf
+rank-bm25

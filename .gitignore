@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+Docs/
+rag/acts_pdfs/
+LLM-Mistral/chroma_db/
+dataset/
+scraper/
+ml_model/
+Predictor/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Generated files
+generated_docs/
+
+# FAISS index - DO commit these (needed for Railway deployment)
+!novaux_faiss_index/
+!novaux_bm25_index.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
